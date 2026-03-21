@@ -3,7 +3,7 @@ cask "mailgo" do
   name "mailgo"
   desc "CLI tool to verify email deliverability via SMTP"
   homepage "https://github.com/Hrid-a/mailgo"
-  version "1.0.0"
+  version "1.0.1"
 
   livecheck do
     skip "Auto-generated on release."
@@ -13,23 +13,23 @@ cask "mailgo" do
 
   on_macos do
     on_intel do
-      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_Darwin_x86_64.tar.gz"
-      sha256 "6773189213d1467e4b888a7adbc323158ec986b0052f75f3c1a3fe6f2ff73352"
+      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_#{version}_Darwin_x86_64.tar.gz"
+      sha256 "107a431d3f082ca2d3aa511d8842b06927f88887699967e3502a8a602a273918"
     end
     on_arm do
-      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_Darwin_arm64.tar.gz"
-      sha256 "e6f7f38a5c077a9733dc3b747adb6584ed0f210d5b0935f2df5d153d3fd0ec62"
+      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_#{version}_Darwin_arm64.tar.gz"
+      sha256 "7fe97f7083f99f12cdc56d6fe5ad967201549473e5f008860ecf23c220054c6f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_Linux_x86_64.tar.gz"
-      sha256 "16332c8ea00db900e654ff1048be34eff477d8767a80ab8ca37cec69362eb8f3"
+      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_#{version}_Linux_x86_64.tar.gz"
+      sha256 "87127ea620874daab361de2cdb6bdae4c4c7ef9de17ba02db814f7f2721fd8dd"
     end
     on_arm do
-      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_Linux_arm64.tar.gz"
-      sha256 "6c8f55db4ce2eef070a8db4cf3916999efce3a251208d518f1fcc08f7c9d59fc"
+      url "https://github.com/Hrid-a/mailgo/releases/download/v#{version}/mailgo_#{version}_Linux_arm64.tar.gz"
+      sha256 "d1a2c5945197dc65c1415cb36a6f7404b2ae4a3e564bb90d41cb659f93253e88"
     end
   end
 
